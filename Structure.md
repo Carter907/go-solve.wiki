@@ -3,10 +3,6 @@ Go-solve is a programming practice website for Golang. The premise is that you l
 ### Endpoints
 Here are the different endpoints in the application:
 
-### /
-> Provides basic information about how to use the site.
-
-### /run-code
-> 
-
-### /task
+### Overview Graph
+Graph of different relationships between pieces of code:
+![endpoint graph](https://i.postimg.cc/6Qmd6vPb/concepts.png)
